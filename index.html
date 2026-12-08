@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali Osama – Cybersecurity Portfolio</title>
+<meta name="description" content="Cybersecurity portfolio of Ali Osama: projects, web and network attacks explained, and certificates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#learning">Learning</a><a href="#web">Web Attacks</a><a href="#network">Network Attacks</a><a href="#certificate">Certificate</a><a href="#contact">Contact</a>
+</div></nav>
+<div class="wrap">
+<header class="hero">
+<h1>Ali Osama</h1>
+<p class="lead">Aspiring cybersecurity professional learning how systems break, so I can help keep them safe.</p>
+<ul class="chips"><li>Network Security</li><li>Web Application Security</li><li>Penetration Testing</li><li>Digital Forensics</li></ul>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p class="intro">I am an aspiring cybersecurity professional with a strong interest in network security, web application security, penetration testing, and digital forensics.</p>
+<p class="intro">I continuously develop my technical knowledge through hands-on labs, practical exercises, cybersecurity platforms, and independent projects.</p>
+<p class="intro">My learning focuses on understanding vulnerabilities, analyzing network traffic, investigating security incidents, and developing practical cybersecurity skills.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Active Directory Lab</h3><p>A Windows Server 2022 environment for learning and practicing Active Directory enumeration and security testing.</p></article>
+<article class="card"><h3>Digital Forensics Portfolio</h3><p>Reports and work from digital forensics investigations.</p></article>
+</div>
+</section>
+
+<section id="learning">
+<h2>What I Am Learning</h2>
+<p class="intro">I study web and network attacks through hands-on labs on three platforms. Below, each attack is explained on its own with three key techniques.</p>
+<a class="btn" href="https://portswigger.net/web-security" rel="noopener">PortSwigger Web Security Academy</a><a class="btn" href="https://tryhackme.com" rel="noopener">TryHackMe</a><a class="btn" href="https://www.root-me.org" rel="noopener">Root-Me</a>
+</section>
+
+<section id="web">
+<h2>Web Attacks</h2>
+<p class="intro">Topics from the PortSwigger Web Security Academy.</p>
+<div class="grid"><article class="card" id="sql-injection"><h3>SQL Injection</h3><p>Inserting SQL into a query to read or change database data.</p><h4>Techniques</h4><ul><li>UNION-based</li><li>Blind (boolean and time-based)</li><li>Error-based</li></ul></article><article class="card" id="xss"><h3>XSS</h3><p>Making a site run attacker-controlled JavaScript in a victim’s browser.</p><h4>Techniques</h4><ul><li>Reflected</li><li>Stored</li><li>DOM-based</li></ul></article><article class="card" id="authentication"><h3>Authentication</h3><p>Weaknesses in how a site checks who a user is.</p><h4>Techniques</h4><ul><li>Username enumeration</li><li>Brute force and password spraying</li><li>Flawed 2FA and password reset logic</li></ul></article><article class="card" id="path-traversal"><h3>Path Traversal</h3><p>Reading files outside the intended folder with ../ sequences.</p><h4>Techniques</h4><ul><li>Simple ../ sequences</li><li>Encoded and nested sequences</li><li>Start-of-path and extension validation bypass</li></ul></article><article class="card" id="ssrf"><h3>SSRF</h3><p>Making the server send requests on the attacker’s behalf.</p><h4>Techniques</h4><ul><li>Against the server itself</li><li>Against back-end systems</li><li>Blind SSRF with out-of-band detection</li></ul></article><article class="card" id="race-conditions"><h3>Race Conditions</h3><p>Exploiting the gap between a check and its use when requests run in parallel.</p><h4>Techniques</h4><ul><li>Limit overrun</li><li>Multi-endpoint races</li><li>Single-packet attack</li></ul></article><article class="card" id="jwt"><h3>JWT</h3><p>Attacks on JSON Web Tokens used for sessions and access control.</p><h4>Techniques</h4><ul><li>Unverified signature</li><li>Algorithm “none”</li><li>Weak signing secret</li></ul></article><article class="card" id="csrf"><h3>CSRF</h3><p>Tricking a logged-in user’s browser into sending an unwanted request.</p><h4>Techniques</h4><ul><li>No defenses in place</li><li>Token validation flaws</li><li>SameSite and Referer bypasses</li></ul></article><article class="card" id="business-logic"><h3>Business Logic</h3><p>Abusing flawed application workflows instead of technical bugs.</p><h4>Techniques</h4><ul><li>Excessive trust in client-side controls</li><li>Flawed assumptions about user behavior</li><li>Skipping or reordering workflow steps</li></ul></article><article class="card" id="os-command-injection"><h3>OS Command Injection</h3><p>Running operating system commands through vulnerable input.</p><h4>Techniques</h4><ul><li>Simple command chaining</li><li>Blind with time delays</li><li>Blind with out-of-band output</li></ul></article><article class="card" id="cors"><h3>CORS</h3><p>Misconfigured cross-origin rules that let other sites read protected data.</p><h4>Techniques</h4><ul><li>Reflected Origin header</li><li>Trusted null origin</li><li>Trusted insecure subdomains</li></ul></article><article class="card" id="file-upload"><h3>File Upload</h3><p>Uploading dangerous files because validation is weak.</p><h4>Techniques</h4><ul><li>Unrestricted upload</li><li>Content-Type validation bypass</li><li>Extension filter bypass</li></ul></article><article class="card" id="information-disclosure"><h3>Information Disclosure</h3><p>Leaking sensitive data such as source code, errors, or credentials.</p><h4>Techniques</h4><ul><li>Verbose error messages</li><li>Debug pages and backup files</li><li>Exposed version control (.git)</li></ul></article><article class="card" id="api-testing"><h3>API Testing</h3><p>Attacks on API endpoints, parameters, and documentation.</p><h4>Techniques</h4><ul><li>Finding hidden endpoints and docs</li><li>Mass assignment</li><li>Server-side parameter pollution</li></ul></article></div>
+</section>
+
+<section id="network">
+<h2>Network Attacks</h2>
+<p class="intro">Common network services and how each one is attacked.</p>
+<div class="grid"><article class="card" id="smb"><h3>SMB</h3><p>Windows file and printer sharing, often misconfigured.</p><h4>Techniques</h4><ul><li>Null session and share enumeration</li><li>Weak or reused credentials</li><li>Unpatched flaws such as MS17-010</li></ul></article><article class="card" id="snmp"><h3>SNMP</h3><p>Protocol for monitoring and managing network devices.</p><h4>Techniques</h4><ul><li>Community string guessing</li><li>Enumeration with snmpwalk</li><li>Abuse of write access</li></ul></article><article class="card" id="smtp"><h3>SMTP</h3><p>Protocol that sends and relays email.</p><h4>Techniques</h4><ul><li>User enumeration (VRFY, RCPT TO)</li><li>Open relay abuse</li><li>Email spoofing</li></ul></article><article class="card" id="ssh"><h3>SSH</h3><p>Encrypted remote administration.</p><h4>Techniques</h4><ul><li>Brute force and password spraying</li><li>Weak or stolen keys</li><li>Outdated server versions</li></ul></article><article class="card" id="nmap"><h3>Nmap</h3><p>Port and service scanner used for reconnaissance.</p><h4>Techniques</h4><ul><li>Host discovery</li><li>Port and version detection</li><li>Nmap Scripting Engine (NSE)</li></ul></article><article class="card" id="nfs"><h3>NFS</h3><p>Directory sharing between Unix and Linux hosts.</p><h4>Techniques</h4><ul><li>Listing exports with showmount</li><li>Mounting open shares</li><li>no_root_squash privilege escalation</li></ul></article><article class="card" id="ftp"><h3>FTP</h3><p>File transfer that sends data in clear text.</p><h4>Techniques</h4><ul><li>Anonymous login</li><li>Brute force</li><li>Credential sniffing</li></ul></article><article class="card" id="telnet"><h3>Telnet</h3><p>Legacy unencrypted remote shell.</p><h4>Techniques</h4><ul><li>Credential sniffing</li><li>Default credentials</li><li>Banner grabbing</li></ul></article><article class="card" id="pop3"><h3>POP3</h3><p>Downloads email from a server to a client.</p><h4>Techniques</h4><ul><li>Credential sniffing</li><li>Brute force</li><li>Credential reuse</li></ul></article><article class="card" id="imap"><h3>IMAP</h3><p>Keeps email on the server and syncs it to devices.</p><h4>Techniques</h4><ul><li>Brute force</li><li>Credential stuffing</li><li>Missing TLS encryption</li></ul></article></div>
+</section>
+
+<section id="certificate" class="cert">
+<h2>Certificate</h2>
+<img src="images/certificate.png" alt="TryHackMe certificate of completion for Ali Osama: Cyber Security 101 Learning Path, 29 August 2026">
+<p>TryHackMe, Cyber Security 101 Learning Path. Completed 29 August 2026 (45 hours 23 minutes). Certificate ID: THM-I9NAX5ANK2.</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<a href="https://github.com/aliegoist3-debug" rel="noopener">GitHub: aliegoist3-debug</a>
+<a href="https://www.linkedin.com/in/ali-osama-770a8a344/" rel="noopener">LinkedIn: Ali Osama</a>
+</section>
+<footer>© 2026 Ali Osama</footer>
+</div>
+</body>
+</html>
